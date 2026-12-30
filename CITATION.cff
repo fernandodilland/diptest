@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: diptest
+abstract: "Hartigan's dip test: tells if some numbers have one peak or more, as with times of a benchmark that has two speeds"
+type: software
+authors:
+  - given-names: Fernando
+    family-names: Dilland
+    website: https://fernandodilland.com
+repository-code: https://github.com/fernandodilland/diptest
+license: MIT
+version: 1.0.0
+date-released: "2026-12-30"
